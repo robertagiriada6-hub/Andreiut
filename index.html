@@ -145,9 +145,12 @@ A ta pentru totdeauna🌸˚˖𓍢ִ໋🌷͙֒✧🩷˚⋆</div>
         // --- LOGICA QUIZ ---
         let currentQuiz = 0;
         const questions = [
-            { q: "Care este mâncarea mea preferată?", a: ["Borș cu tocmagi", "Paste", "Sarmale", "Pireu cu cărniță"], correct: 3 },
+            { q: "Care este mâncarea mea preferată?", a: ["Borș", "Paste", "Sarmale", "Pireu cu cărniță"], correct: 3 },
             { q: "Ce am purtat când ne-am văzut prima dată?", a: ["Rochie", "Blugi", "Fustă", "Pantaloni scurți"], correct: 0 },
-            { q: "Cine este mai gelos dintre noi doi?", a: ["Tu", "Eu", "Amândoi", "Niciunul"], correct: 1 }
+            { q: "Care este adevărul despre mine?", a: ["Iubesc profund", "Mă atașez complet", "Dau tot când iubesc", "Nu iubesc pe jumătate"], correct:0,1, 2, 3},
+            { q: "Care este lucrul care mă liniștește cel mai mult?", a: ["Să dorm", "Să stau în brațele tale", "Să ascult muzică", "Să ies să mă plimb"], correct: 1 },
+            { q: "Care este limbajul meu principal de iubire?", a: ["Cuvinte frumoase", "Timp petrecut împreună", "Gesturi mici și atenție", "Contact fizic"], correct: 3 },
+        
         ];
 
         function goToQuiz() { next(4); currentQuiz = 0; loadQuestion(); }
@@ -222,4 +225,5 @@ A ta pentru totdeauna🌸˚˖𓍢ִ໋🌷͙֒✧🩷˚⋆</div>
         }
     </script>
 </body>
+
 </html>
